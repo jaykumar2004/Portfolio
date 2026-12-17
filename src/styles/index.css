@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Theme tokens as "R G B" triplets so Tailwind can apply opacity (e.g. bg-j-bg/95).
+   Placeholder palette: replace with your own colors. */
+@layer base {
+  :root {
+    --j-bg: 246 244 238;
+    --j-surface: 255 255 255;
+    --j-sidebar: 251 250 246;
+    --j-panel: 240 237 228;
+    --j-line: 226 222 206;
+    --j-text: 29 28 23;
+    --j-muted: 110 106 93;
+    --j-hover: 236 232 220;
+    --j-active: 29 28 23;
+    --j-activeText: 255 255 255;
+    --j-yellow: 242 212 95;
+    --j-yellowHover: 235 201 74;
+    color-scheme: light;
+  }
+
+  .dark {
+    --j-bg: 19 19 22;
+    --j-surface: 27 27 31;
+    --j-sidebar: 23 23 27;
+    --j-panel: 31 31 36;
+    --j-line: 44 44 51;
+    --j-text: 241 239 232;
+    --j-muted: 154 151 140;
+    --j-hover: 36 36 42;
+    --j-active: 241 239 232;
+    --j-activeText: 19 19 22;
+    --j-yellow: 242 212 95;
+    --j-yellowHover: 232 201 78;
+    color-scheme: dark;
+  }
+
+  html { scroll-behavior: smooth; }
+  body { @apply m-0 antialiased; font-family: 'DM Sans', sans-serif; }
+  * { box-sizing: border-box; }
+  :focus-visible { outline: 2px solid #c6ad4e; outline-offset: 2px; }
+  /* Form fields don't inherit color by default, so they stayed black in dark mode. */
+  input, textarea, select, button { color: inherit; }
+  input, textarea, select { color: rgb(var(--j-text)); }
+  input::placeholder, textarea::placeholder { color: rgb(var(--j-muted)); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

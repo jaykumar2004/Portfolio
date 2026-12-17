@@ -1,0 +1,131 @@
+{
+  "updatedAt": "2026-12-17T10:37:46.726Z",
+  "items": [
+    {
+      "id": "adobe-turns-off-generative-ai",
+      "title": "Adobe lets Photoshop and Lightroom users switch off generative AI",
+      "url": "https://techenclave.com/news/archive/2026/12",
+      "source": "TechEnclave",
+      "category": "Software",
+      "publishedAt": "2026-12-17T12:00:00.000Z",
+      "summary": "Generative AI can now be turned off in Photoshop and Lightroom, but AI selection and masking tools still work.",
+      "body": [
+        "Adobe has added a setting that lets people turn off generative AI features in Photoshop and Lightroom. The change suits photographers and designers who want to avoid generative tools without giving up the rest of the apps.",
+        "According to TechEnclave's December archive, the AI selection and masking tools keep working after the switch. The archive entry is a short news item, so check the original for the exact menu path and the full list of affected features."
+      ],
+      "origin": "curated"
+    },
+    {
+      "id": "meta-muse-video-and-image-2",
+      "title": "Meta releases Muse Video 2 and Muse Image 2",
+      "url": "https://www.techmeme.com/river?trk=public_post-text",
+      "source": "Techmeme",
+      "category": "AI",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "summary": "Meta's new video tool generates clips up to 30 seconds long, with audio synced to the picture.",
+      "body": [
+        "Meta has released two new models in its Muse family: Muse Video 2 and Muse Image 2. The video model can generate clips of up to 30 seconds, with synced audio.",
+        "Techmeme reported the launch on 16 December 2026. For pricing, availability and technical details, read the original reports linked from Techmeme."
+      ],
+      "origin": "curated"
+    },
+    {
+      "id": "google-gemini-live-duplex",
+      "title": "Google launches Gemini Live Duplex 1",
+      "url": "https://www.techmeme.com/river?trk=public_post-text",
+      "source": "Techmeme",
+      "category": "AI",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "summary": "The model can see, listen and talk at the same time, unlike a typical turn-by-turn voice assistant.",
+      "body": [
+        "Google has launched Gemini Live Duplex 1, a model that can see, listen and talk at the same time. It arrived alongside an update to Gemini Live 1.",
+        "Being able to listen and speak simultaneously is the main difference from a typical voice assistant that waits for you to finish before it responds. Techmeme reported the launch on 16 December 2026. Read the original for where and when the feature is rolling out."
+      ],
+      "origin": "curated"
+    },
+    {
+      "id": "apple-health-redesign-ios-27-3",
+      "title": "Apple Health gets a redesign in iOS 27.3",
+      "url": "https://techenclave.com/news/archive/2026/12",
+      "source": "TechEnclave",
+      "category": "Apple",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "summary": "The update adds daily summaries and long-term trend views for Apple Intelligence devices.",
+      "body": [
+        "iOS 27.3 redesigns the Health app with daily summaries and longer-term trend views. The update applies to Apple Intelligence devices.",
+        "TechEnclave's December archive lists this among its 16 December stories. Apple's release notes will give the full list of changes."
+      ],
+      "origin": "curated"
+    },
+    {
+      "id": "anna-s-archive-shutting-down",
+      "title": "Anna's Archive says it is shutting down",
+      "url": "https://www.techmeme.com/river?trk=public_post-text",
+      "source": "Techmeme",
+      "category": "Internet",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "summary": "The site says it lost its servers, data and most of its donations in a suspected enforcement action.",
+      "body": [
+        "Anna's Archive says it is shutting down. The operators report losing their servers, their data and most of their donations, which they link to a suspected enforcement action.",
+        "Techmeme reported the announcement on 16 December 2026. The operators' own statement is the best source for what happened next."
+      ],
+      "origin": "curated"
+    },
+    {
+      "id": "spacex-broadcom-ai-chip",
+      "title": "SpaceX and Broadcom are reportedly working on an AI chip",
+      "url": "https://www.techmeme.com/river?trk=public_post-text",
+      "source": "Techmeme",
+      "category": "Hardware",
+      "publishedAt": "2026-12-16T12:00:00.000Z",
+      "summary": "Reuters reports the chip, made by TSMC, could be ready around mid-2028.",
+      "body": [
+        "Reuters reports that SpaceX is working with Broadcom on an AI chip that would be manufactured by TSMC. The chip could be ready around mid-2028.",
+        "This is a reported plan, not an announced product, so treat the timeline as an estimate. Techmeme relayed the report on 16 December 2026."
+      ],
+      "origin": "curated"
+    },
+    {
+      "id": "claude-home-screen-widgets",
+      "title": "Claude's custom Home Screen widgets enter beta",
+      "url": "https://techenclave.com/news/archive/2026/12",
+      "source": "TechEnclave",
+      "category": "AI",
+      "publishedAt": "2026-12-15T12:00:00.000Z",
+      "summary": "The widgets are in beta on iOS and Android, and background requests count toward usage limits.",
+      "body": [
+        "Claude now has custom Home Screen widgets in beta on iOS and Android. Requests the widgets make in the background count toward the usage limits people already have.",
+        "TechEnclave reported this on 15 December 2026. Check the app stores or Anthropic's announcement for which widgets are included."
+      ],
+      "origin": "curated"
+    },
+    {
+      "id": "techrepublic-tech-stories-2026",
+      "title": "The 10 tech stories that defined 2026",
+      "url": "https://www.techrepublic.com/article/news-biggest-tech-stories-2026/",
+      "source": "TechRepublic",
+      "category": "Feature",
+      "publishedAt": "2026-12-09T12:00:00.000Z",
+      "summary": "A year-end look at the stories that changed what people buy, build and regulate, from AI coding agents to the SpaceX IPO.",
+      "body": [
+        "TechRepublic's year-end list covers ten stories from 2026. They include AI coding agents, a California jury's $6 million verdict against Meta and YouTube over platform design (which Meta has appealed), and SpaceX's IPO on Nasdaq in June.",
+        "The list also covers Apple's first foldable phone, the iPhone Duo, which was unveiled in September and went on sale in October. It notes that AI demand pushed up memory and storage costs, with Gartner reporting third-quarter PC shipments down 22.4% year over year. Other entries include a Microsoft 365 outage in November, a nationwide FAA ground stop, and Jensen Huang's brief resignation as Nvidia's CEO before the board reinstated him on 23 November."
+      ],
+      "origin": "curated"
+    },
+    {
+      "id": "cloudflare-post-quantum-2027",
+      "title": "Cloudflare moves its post-quantum deadline to 2027",
+      "url": "https://cryptobriefing.com/matthew-prince-denies-shorting-crypto-quantum/",
+      "source": "CryptoBriefing",
+      "category": "Security",
+      "publishedAt": "2026-12-08T12:00:00.000Z",
+      "summary": "CEO Matthew Prince denied shorting crypto and urged projects to prepare for post-quantum cryptography.",
+      "body": [
+        "Cloudflare CEO Matthew Prince denied that he is shorting crypto. In the same discussion he argued that projects should prepare for post-quantum cryptography, which he described as a risk to RSA and elliptic-curve systems.",
+        "Cloudflare has moved its full post-quantum transition target from 2029 to 2027. CryptoBriefing reported this on 8 December 2026."
+      ],
+      "origin": "curated"
+    }
+  ]
+}
