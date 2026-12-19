@@ -9,9 +9,9 @@ import Reveal from "../components/Reveal";
 import { projects } from "./Projects";
 
 const featured = projects.slice(0, 3);
-const TYPED_WORDS = ["web.", "apps.", "React.", "MERN."];
+const TYPED_WORDS = ["web.", "apps.", "Mern"];
 
-export default function Home() {
+export default function Home() {  
   const [selected, setSelected] = useState(null);
   const closeModal = useCallback(() => setSelected(null), []);
 
