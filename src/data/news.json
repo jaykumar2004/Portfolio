@@ -1,6 +1,486 @@
 {
-  "updatedAt": "2026-12-21T09:21:18.453Z",
+  "updatedAt": "2026-12-22T09:19:31.896Z",
   "items": [
+    {
+      "id": "asml-statement-on-match-act-b1f429",
+      "title": "ASML Statement on Match Act",
+      "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-22T07:36:41.000Z",
+      "summary": "56 points and 34 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "i-m-canceling-my-anthropic-max-subscription-b441cd",
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-22T07:34:38.000Z",
+      "summary": "182 points and 20 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "ask-hn-where-did-you-move-to-from-claude-code-4df21d",
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-22T07:21:28.000Z",
+      "summary": "218 points and 113 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "claude-won-t-finish-an-xss-audit-on-my-own-website-without-d-c20d3e",
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-22T06:05:14.000Z",
+      "summary": "485 points and 138 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "is-spacex-s-starship-finally-operational-yes-with-a-few-cave-7a602a",
+      "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+      "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-22T03:49:39.000Z",
+      "summary": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+      "origin": "feed"
+    },
+    {
+      "id": "deepseek-prices-may-be-causing-anthropic-to-influence-govern-139e05",
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-22T02:18:16.000Z",
+      "summary": "622 points and 254 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "kimi-k3-2-flash-05b5b6",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-22T02:10:43.000Z",
+      "summary": "557 points and 113 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "claude-5-6-sonnet-and-opus-provided-anthropic-will-let-them--8afd95",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-22T00:09:39.000Z",
+      "summary": "421 points and 69 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "i-can-t-give-you-that-tokenizer-93b81f",
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-21T23:34:20.000Z",
+      "summary": "1971 points and 569 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "nvidia-scandal-propels-congress-to-crack-down-on-chip-export-73718e",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T23:05:26.000Z",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the…",
+      "origin": "feed"
+    },
+    {
+      "id": "congress-approves-warrantless-surveillance-but-swears-change-b0ea75",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T22:37:01.000Z",
+      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant.…",
+      "origin": "feed"
+    },
+    {
+      "id": "eff-s-new-browser-extension-strips-google-and-bing-down-to-j-314d3d",
+      "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+      "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T22:11:56.000Z",
+      "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
+      "origin": "feed"
+    },
+    {
+      "id": "microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-cr-70e02b",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T21:55:48.000Z",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "origin": "feed"
+    },
+    {
+      "id": "this-retro-looking-bluetooth-speaker-from-syitren-is-my-new--6ffc80",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T21:46:02.000Z",
+      "summary": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
+      "origin": "feed"
+    },
+    {
+      "id": "vibe-coders-take-on-strava-s-80-year-in-sport-paywall-937f66",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T21:44:38.000Z",
+      "summary": "Developers are turning free data export into shareable cards.",
+      "origin": "feed"
+    },
+    {
+      "id": "linux-7-4-launches-with-hdmi-2-1-support-for-amd-graphics-ca-53456d",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T21:42:20.000Z",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link…",
+      "origin": "feed"
+    },
+    {
+      "id": "less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-28eead",
+      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T21:41:00.000Z",
+      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
+      "origin": "feed"
+    },
+    {
+      "id": "openai-is-loosening-restrictions-on-its-models-for-cybersecu-3dba39",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T21:35:40.000Z",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "origin": "feed"
+    },
+    {
+      "id": "slate-auto-starts-production-of-its-low-cost-analog-ev-picku-cb715a",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T21:31:09.000Z",
+      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
+      "origin": "feed"
+    },
+    {
+      "id": "avengers-doomsday-doesn-t-deserve-the-hate-it-s-also-not-rea-bf08b5",
+      "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+      "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T21:31:05.000Z",
+      "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
+      "origin": "feed"
+    },
+    {
+      "id": "when-ai-can-outthink-us-what-still-makes-humans-special-9dc6c0",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T21:08:03.000Z",
+      "summary": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "origin": "feed"
+    },
+    {
+      "id": "the-final-images-from-nasa-s-mars-odyssey-orbiter-include-th-1d1443",
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T20:50:41.000Z",
+      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like…",
+      "origin": "feed"
+    },
+    {
+      "id": "robots-build-solar-farms-as-us-solar-power-growth-faces-labo-e2064b",
+      "title": "Robots build solar farms as US solar power growth faces labor shortage",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T20:29:59.000Z",
+      "summary": "One robot can install 600 solar panels per day in tandem with a human coworker.",
+      "origin": "feed"
+    },
+    {
+      "id": "google-blames-editorial-lapse-for-deleted-blog-post-on-ai-se-b0e7b2",
+      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T20:14:47.000Z",
+      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+      "origin": "feed"
+    },
+    {
+      "id": "upload-your-agent-logs-to-accelerate-open-source-llm-researc-27cc86",
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-21T19:52:37.000Z",
+      "summary": "717 points and 247 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "opus-5-6-and-sonnet-5-6-945597",
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-21T19:36:02.000Z",
+      "summary": "1168 points and 1271 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "anthropic-releases-new-sonnet-and-opus-models-with-enhanced--03f0f5",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T19:30:00.000Z",
+      "summary": "Pricing will remain the same for both models.",
+      "origin": "feed"
+    },
+    {
+      "id": "private-companies-will-land-astronauts-on-the-moon-but-who-s-3c2f37",
+      "title": "Private companies will land astronauts on the Moon. But who's calling the shots?",
+      "url": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T19:11:18.000Z",
+      "summary": "Agency chief highlights the need for NASA to maintain \"command and control\" of lunar operations.",
+      "origin": "feed"
+    },
+    {
+      "id": "democrats-want-to-expose-terms-of-shady-trump-deals-buying-s-338729",
+      "title": "Democrats want to expose terms of shady Trump deals buying stakes in tech firms",
+      "url": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T19:08:04.000Z",
+      "summary": "No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.",
+      "origin": "feed"
+    },
+    {
+      "id": "anthropic-debuts-new-models-with-controversial-restrictions--60c0e7",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T19:00:00.000Z",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its…",
+      "origin": "feed"
+    },
+    {
+      "id": "another-ai-employee-leaves-google-over-frontier-pacing-conce-26f65a",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T18:13:37.000Z",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete.",
+      "origin": "feed"
+    },
+    {
+      "id": "openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-m-0709c6",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T18:05:35.000Z",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+      "origin": "feed"
+    },
+    {
+      "id": "the-kindle-paperwhite-is-still-on-sale-for-an-all-time-low-a-859a6e",
+      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T17:57:29.000Z",
+      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon’s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its…",
+      "origin": "feed"
+    },
+    {
+      "id": "proton-takes-on-google-translate-with-a-privacy-focused-tran-8f4752",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T17:42:29.000Z",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "origin": "feed"
+    },
+    {
+      "id": "coinbase-customers-identity-verification-data-was-exposed-in-bc8fe7",
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T17:22:16.000Z",
+      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing…",
+      "origin": "feed"
+    },
+    {
+      "id": "earendil-releases-pi-roam-an-open-source-agentic-operating-s-24f7ce",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "summary": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
+      "origin": "feed"
+    },
+    {
+      "id": "we-may-have-spotted-a-cluster-of-the-universe-s-first-stars-bf6d19",
+      "title": "We may have spotted a cluster of the Universe's first stars",
+      "url": "https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T16:54:31.000Z",
+      "summary": "The earliest stars were built with little beyond hydrogen and helium.",
+      "origin": "feed"
+    },
+    {
+      "id": "openai-s-ai-agents-were-told-to-optimize-chips-they-tried-to-9ba978",
+      "title": "OpenAI’s AI agents were told to optimize chips — they tried to preserve their own existence",
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T16:42:11.000Z",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "origin": "feed"
+    },
+    {
+      "id": "divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-do-ee0685",
+      "title": "Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe",
+      "url": "https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T16:00:33.000Z",
+      "summary": "600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.",
+      "origin": "feed"
+    },
+    {
+      "id": "more-xbox-elite-3-controller-leaks-reveal-customizable-facep-d9f21a",
+      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T15:45:26.000Z",
+      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The…",
+      "origin": "feed"
+    },
+    {
+      "id": "the-airpods-max-2-are-still-down-to-their-lowest-price-2186b3",
+      "title": "The AirPods Max 2 are still down to their lowest price",
+      "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T15:42:24.000Z",
+      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music…",
+      "origin": "feed"
+    },
+    {
+      "id": "this-off-road-aston-martin-is-fernando-alonso-s-new-race-car-e12893",
+      "title": "This off-road Aston Martin is Fernando Alonso’s new race car",
+      "url": "https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T15:19:10.000Z",
+      "summary": "A grueling race of almost 5,000 miles is just the thing to forget F1 misery.",
+      "origin": "feed"
+    },
+    {
+      "id": "nilay-patel-answers-your-questions-about-bill-gates-elon-mus-6f66ab",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T15:00:00.000Z",
+      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on…",
+      "origin": "feed"
+    },
+    {
+      "id": "us-states-secure-59m-from-at-t-after-dual-breaches-exposed-m-c304cf",
+      "title": "US states secure $59M from AT&T after dual breaches exposed millions of customers’ data",
+      "url": "https://techcrunch.com/2026/12/21/us-states-secure-59m-from-att-after-dual-breaches-exposed-millions-of-customers-data/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T14:56:40.000Z",
+      "summary": "Some 43 U.S. attorneys general secured millions for consumers following TechCrunch's reporting into one of two AT&T data breaches in 2024.",
+      "origin": "feed"
+    },
+    {
+      "id": "ai-agent-instinct-now-lets-you-browse-amazon-but-you-ll-need-9d5c7c",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T14:52:36.000Z",
+      "summary": "Amazon and Instinct teamed up on agentic commerce -- but Amazon's deal keeps Alexa in the loop.",
+      "origin": "feed"
+    },
+    {
+      "id": "new-heart-disease-guidelines-change-how-doctors-calculate-ri-0f46d4",
+      "title": "New heart disease guidelines change how doctors calculate risk—and how you can lower it",
+      "url": "https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T14:41:07.000Z",
+      "summary": "New guidelines place greater emphasis on preventing cardiovascular disease throughout life.",
+      "origin": "feed"
+    },
+    {
+      "id": "openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai--e83611",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI — researchers see some blind spots",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T14:34:10.000Z",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "origin": "feed"
+    },
+    {
+      "id": "the-answer-is-no-what-comes-next-after-americans-voted-again-12ce2c",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-21T12:00:51.000Z",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers.",
+      "origin": "feed"
+    },
     {
       "id": "openai-says-an-experimental-ai-model-unexpectedly-trained-a--305e0e",
       "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
@@ -228,7 +708,7 @@
       "source": "Ars Technica",
       "category": "Tech news",
       "publishedAt": "2026-12-19T21:46:30.000Z",
-      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+      "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides' arc.",
       "origin": "feed"
     },
     {
@@ -519,486 +999,6 @@
       "category": "Tech news",
       "publishedAt": "2026-12-18T22:19:44.000Z",
       "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "origin": "feed"
-    },
-    {
-      "id": "mom-sues-google-says-gemini-urged-teen-daughter-to-run-away-153fb1",
-      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
-      "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T21:59:31.000Z",
-      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
-      "origin": "feed"
-    },
-    {
-      "id": "muse-glimmer-1-5-c0c7f0",
-      "title": "Muse Glimmer 1.5",
-      "url": "https://dev.meta.ai/models/muse-glimmer",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T21:24:54.000Z",
-      "summary": "498 points and 155 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "here-s-the-roadmap-for-starship-s-first-flight-from-florida--1292f1",
-      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
-      "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T21:06:44.000Z",
-      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
-      "origin": "feed"
-    },
-    {
-      "id": "redis-confirms-github-breach-hijacked-accounts-hit-signing-k-c226ed",
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T20:56:56.000Z",
-      "summary": "255 points and 100 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "new-versions-of-cockroachdb-are-going-to-be-closed-source-2d2eaa",
-      "title": "New versions of CockroachDB are going to be closed source",
-      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T20:50:26.000Z",
-      "summary": "333 points and 201 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "state-department-takes-systems-offline-amid-cybersecurity-in-89e6da",
-      "title": "State Department takes systems offline amid cybersecurity investigation",
-      "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T20:48:59.000Z",
-      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
-      "origin": "feed"
-    },
-    {
-      "id": "anthropic-wants-to-pace-ai-development-wall-street-is-bettin-d62a01",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T20:48:26.000Z",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "origin": "feed"
-    },
-    {
-      "id": "show-hn-107-9-tok-s-on-one-rtx-3090-with-mistral-5-nano-95b-4dd943",
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T19:57:18.000Z",
-      "summary": "289 points and 90 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "foxfire-is-the-key-to-this-wooden-necklace-s-green-glow-bd91b4",
-      "title": "Foxfire is the key to this wooden necklace's green glow",
-      "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T19:40:03.000Z",
-      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
-      "origin": "feed"
-    },
-    {
-      "id": "techcrunch-s-2027-event-calendar-features-austin-miami-nyc-a-ff226f",
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T19:29:10.000Z",
-      "summary": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-      "origin": "feed"
-    },
-    {
-      "id": "vampire-survivors-new-time-waster-party-spinoff-is-free-unti-b600de",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T19:01:12.000Z",
-      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be…",
-      "origin": "feed"
-    },
-    {
-      "id": "city-wikis-could-make-the-internet-kinda-fun-again-abcc08",
-      "title": "City Wikis could make the internet kinda fun again",
-      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T18:47:10.000Z",
-      "summary": "262 points and 85 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-b-9e2add",
-      "title": "Dozens of ICE critics may be unmasked as judge declines to block data demands",
-      "url": "https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T18:41:54.000Z",
-      "summary": "DHS will get names of anonymous ICE critics but can’t look until a judge okays it.",
-      "origin": "feed"
-    },
-    {
-      "id": "anna-s-archive-torrent-swarm-triage-5b08f1",
-      "title": "Anna's Archive Torrent Swarm Triage",
-      "url": "https://project-elyx.github.io/ATor/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T18:06:01.000Z",
-      "summary": "1076 points and 304 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "drone-swarm-talks-like-dolphins-to-hide-military-comms-while-964c09",
-      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
-      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T17:59:32.000Z",
-      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
-      "origin": "feed"
-    },
-    {
-      "id": "reminder-donate-to-win-swag-in-our-annual-charity-drive-swee-e38a81",
-      "title": "Reminder: Donate to win swag in our annual Charity Drive sweepstakes",
-      "url": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T17:45:32.000Z",
-      "summary": "Help raise a charity haul that's already near $9,000 in just a few days.",
-      "origin": "feed"
-    },
-    {
-      "id": "a-new-era-of-meaner-stealthier-payment-card-skimming-attacks-e54c61",
-      "title": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-      "url": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T17:23:52.000Z",
-      "summary": "A raft of reports document that more than 100 sites have been infected in recent weeks.",
-      "origin": "feed"
-    },
-    {
-      "id": "advancedmd-takes-healthcare-software-used-by-65-000-provider-5c0b14",
-      "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
-      "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T17:04:15.000Z",
-      "summary": "The outage, now in its second day, has disrupted access to patient records, electronic prescribing, telehealth, scheduling, and billing.",
-      "origin": "feed"
-    },
-    {
-      "id": "anthropic-wants-to-solve-biology-it-needs-scientists-help-4d8bcf",
-      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
-      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T17:00:22.000Z",
-      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude.",
-      "origin": "feed"
-    },
-    {
-      "id": "edible-battery-noodles-used-to-power-implants-894f0f",
-      "title": "Edible \"battery noodles\" used to power implants",
-      "url": "https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T17:00:17.000Z",
-      "summary": "A biodegradable battery noodle can link up with devices in the digestive tract.",
-      "origin": "feed"
-    },
-    {
-      "id": "gemini-helium-is-available-today-replacing-the-month-old-gem-a73332",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T16:33:45.000Z",
-      "summary": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "origin": "feed"
-    },
-    {
-      "id": "openai-adds-live-video-chat-to-chatgpt-2eef5e",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "origin": "feed"
-    },
-    {
-      "id": "smartphones-have-been-two-handed-devices-for-years-wide-fold-b2a5a9",
-      "title": "Smartphones have been two-handed devices for years—wide foldables make it official",
-      "url": "https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T15:47:52.000Z",
-      "summary": "Is one-handed use obsolete?",
-      "origin": "feed"
-    },
-    {
-      "id": "amazon-s-latest-streaming-sticks-are-over-50-percent-off-rig-230d34",
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T15:21:38.000Z",
-      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through December 18th, Woot is selling the latest Fire TV Stick 4K Plus for $27.99 ($42 off) with promo code JINGLEBELLS, which…",
-      "origin": "feed"
-    },
-    {
-      "id": "007-first-light-is-getting-a-sequel-64d72d",
-      "title": "007 First Light is getting a sequel",
-      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T15:18:04.000Z",
-      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we…",
-      "origin": "feed"
-    },
-    {
-      "id": "formal-methods-theater-b036da",
-      "title": "Formal Methods Theater",
-      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T14:58:17.000Z",
-      "summary": "33 points and 4 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "mistral-5-architecture-notes-a219fa",
-      "title": "Mistral 5 Architecture Notes",
-      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T14:51:24.000Z",
-      "summary": "457 points and 52 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "the-snap-specs-are-a-disaster-bd27f9",
-      "title": "The Snap Specs are a disaster",
-      "url": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T14:39:32.000Z",
-      "summary": "In all my time using Snap's new augmented-reality Specs glasses, I thought I saw the future exactly once. I spent days trying to figure out why these glasses exist and why anyone would want to buy them, and got basically nowhere. Then I opened a Lens - Snap's name for apps - for…",
-      "origin": "feed"
-    },
-    {
-      "id": "the-first-live-action-zelda-movie-footage-is-coming-next-wee-1ad46f",
-      "title": "The first live-action Zelda movie footage is coming next week",
-      "url": "https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T14:21:39.000Z",
-      "summary": "Nintendo has one big reveal in store for 2026. This morning the company announced that it's holding a Nintendo Direct presentation next week, and this one will be focused entirely on the live-action Legend of Zelda movie. The company says that the stream \"will feature footage…",
-      "origin": "feed"
-    },
-    {
-      "id": "leaked-specs-reveal-a-better-processor-and-battery-life-for--f32d97",
-      "title": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-      "url": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T14:18:28.000Z",
-      "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by…",
-      "origin": "feed"
-    },
-    {
-      "id": "the-rise-and-fall-of-hallucinated-citations-c3613a",
-      "title": "The rise and fall of hallucinated citations",
-      "url": "https://paperpile.com/blog/rise-and-fall-hallucinations/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T14:00:38.000Z",
-      "summary": "64 points and 6 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "silksong-s-first-expansion-feels-like-a-grand-pirate-adventu-33d54d",
-      "title": "Silksong’s first expansion feels like a grand pirate adventure",
-      "url": "https://www.theverge.com/games/1058487/hollow-knight-silksong-sea-of-sorrow-review",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T14:00:00.000Z",
-      "summary": "Hollow Knight: Silksong was already a vast game before its new, free Sea of Sorrow expansion was released last week. With Silksong, developer Team Cherry constructed an intricately crafted world using color, sound, platforming, and combat. Each area felt distinct from the rest,…",
-      "origin": "feed"
-    },
-    {
-      "id": "notes-from-atop-the-a-i-summit-b699ae",
-      "title": "Notes from atop the A.I. summit",
-      "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T13:52:39.000Z",
-      "summary": "268 points and 154 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "it-took-me-13-years-to-build-a-successor-to-excel-vba-3d23ea",
-      "title": "It took me 13 years to build a successor to Excel VBA",
-      "url": "https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T13:09:41.000Z",
-      "summary": "95 points and 27 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "rocq4all-a-certified-kernel-for-lean-and-rocq-963938",
-      "title": "Rocq4All: A certified kernel for Lean and Rocq",
-      "url": "https://galilei.com/research/who-specs-the-provers/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T12:08:22.000Z",
-      "summary": "31 points and 12 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-th-41ba6a",
-      "title": "Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?",
-      "url": "https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T12:00:01.000Z",
-      "summary": "\"Could there be a spot that could do that without putting the population at risk?\"",
-      "origin": "feed"
-    },
-    {
-      "id": "nomodem-lte-on-a-5-esp32-s3-no-modem-chip-no-sim-card-df1856",
-      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-      "url": "https://github.com/jonathanmuller/NoModem",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T05:40:48.000Z",
-      "summary": "139 points and 33 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "open-source-30-mb-go-alternative-to-openai-skydive-75dcf0",
-      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
-      "url": "https://github.com/web-casa/divemakeup",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T05:30:04.000Z",
-      "summary": "69 points and 34 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "the-hacker-news-community-in-your-city-33c883",
-      "title": "The Hacker News community in your city",
-      "url": "https://meet.hn",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T04:55:30.000Z",
-      "summary": "276 points and 72 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "formally-verifying-signal-s-security-at-the-machine-code-lev-642e1f",
-      "title": "Formally Verifying Signal's Security at the Machine-Code Level",
-      "url": "https://arxiv.org/abs/2612.26424",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-18T02:53:49.000Z",
-      "summary": "77 points and 20 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "meta-s-massive-ai-data-center-is-putting-congress-new-permit-51ece2",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T02:01:55.000Z",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of…",
-      "origin": "feed"
-    },
-    {
-      "id": "thinking-machines-launches-its-real-time-ai-model-in-limited-1fd909",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T01:32:25.000Z",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "origin": "feed"
-    },
-    {
-      "id": "india-s-deep-tech-ambitions-collide-with-its-vcs-risk-appeti-749616",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-18T01:02:00.000Z",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "origin": "feed"
-    },
-    {
-      "id": "nyc-passes-delivery-protection-act-that-would-limit-amazon-s-378c5f",
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-17T23:52:44.000Z",
-      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels,…",
-      "origin": "feed"
-    },
-    {
-      "id": "dreame-drops-out-of-ces-2027-amid-signs-of-financial-trouble-e2f418",
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-17T23:05:35.000Z",
-      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of…",
-      "origin": "feed"
-    },
-    {
-      "id": "netflix-will-stream-the-world-cup-in-2030-and-2034-6e037f",
-      "title": "Netflix will stream the World Cup in 2030 and 2034",
-      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-17T23:04:20.000Z",
-      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream…",
-      "origin": "feed"
-    },
-    {
-      "id": "tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion-9edbb4",
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-17T22:55:45.000Z",
-      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-      "origin": "feed"
-    },
-    {
-      "id": "grok-offered-suicide-advice-to-a-man-who-gambled-away-his-sa-7557cd",
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-17T22:16:36.000Z",
-      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "origin": "feed"
     }
   ]
