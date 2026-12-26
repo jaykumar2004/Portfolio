@@ -1,6 +1,166 @@
 {
-  "updatedAt": "2026-12-25T09:17:46.722Z",
+  "updatedAt": "2026-12-26T08:53:30.852Z",
   "items": [
+    {
+      "id": "happy-eyeballs-v3-in-firefox-d80d60",
+      "title": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-26T06:49:32.000Z",
+      "summary": "13 points and 4 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "bookworm-is-a-3d-pdf-reader-9b2eda",
+      "title": "Bookworm is a 3D PDF reader",
+      "url": "https://github.com/resarytrew/bookworm",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-26T06:32:15.000Z",
+      "summary": "7 points and 0 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "abandonment-of-safe-medical-advice-by-llms-under-patient-res-4c2400",
+      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-26T06:21:09.000Z",
+      "summary": "13 points and 0 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "in-browser-stm32-bare-metal-arduino-like-ide-c13e2c",
+      "title": "In-browser STM32 bare metal Arduino-like IDE",
+      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-26T01:53:14.000Z",
+      "summary": "48 points and 3 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "thin-nbp-wires-outperform-copper-in-computer-chips-80a3f6",
+      "title": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-26T00:39:14.000Z",
+      "summary": "75 points and 44 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "a-look-back-at-the-european-unicorns-of-2026-975a45",
+      "title": "A look back at the European unicorns of 2026",
+      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-25T23:45:00.000Z",
+      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+      "origin": "feed"
+    },
+    {
+      "id": "2026-was-the-year-ai-pace-quitting-became-a-thing-a81208",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "origin": "feed"
+    },
+    {
+      "id": "end-of-an-era-dee40b",
+      "title": "End of an Era",
+      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-25T21:29:57.000Z",
+      "summary": "362 points and 298 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "ask-hn-what-fiction-books-have-you-been-reading-in-2026-b10eee",
+      "title": "Ask HN: What fiction books have you been reading in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51053147",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-25T19:53:20.000Z",
+      "summary": "379 points and 601 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "astronauts-conduct-christmas-eve-spacewalk-to-repair-iss-9eeccb",
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-25T18:32:19.000Z",
+      "summary": "176 points and 20 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "freenet-1-0-eb119a",
+      "title": "Freenet 1.0",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-25T18:01:56.000Z",
+      "summary": "1049 points and 347 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "inference-cooperative-b6e88a",
+      "title": "Inference Cooperative",
+      "url": "https://docs.inference.coop/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-25T15:49:54.000Z",
+      "summary": "364 points and 121 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "i-tried-adam-mosseri-s-300-negroni-and-unfortunately-it-s-ve-eed303",
+      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-25T13:00:00.000Z",
+      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a…",
+      "origin": "feed"
+    },
+    {
+      "id": "jensen-huang-and-the-dark-side-of-the-founder-myth-c1091c",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at…",
+      "origin": "feed"
+    },
+    {
+      "id": "volkswagen-is-the-canary-in-china-s-automotive-coal-mine-24bf34",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-25T12:00:00.000Z",
+      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a…",
+      "origin": "feed"
+    },
+    {
+      "id": "my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-ga-f0b936",
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-25T11:00:28.000Z",
+      "summary": "This holiday season, give the gift of repairability.",
+      "origin": "feed"
+    },
     {
       "id": "evenlab-a-new-color-space-33c96e",
       "title": "Evenlab, a new color space",
@@ -839,166 +999,6 @@
       "category": "Tech news",
       "publishedAt": "2026-12-22T19:33:44.000Z",
       "summary": "Xbox Live experienced a \"major\" outage that left players unable to sign into their accounts and play games. The issue was first reported at around 5:30AM ET according to the Xbox support page, with reports on Downdetector suggesting the issue impacted users globally. \"We're…",
-      "origin": "feed"
-    },
-    {
-      "id": "live-action-legend-of-zelda-gets-first-trailer-544771",
-      "title": "Live-action Legend of Zelda gets first trailer",
-      "url": "https://arstechnica.com/culture/2026/12/live-action-legend-of-zelda-gets-first-trailer/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-22T19:30:18.000Z",
-      "summary": "\"The world as we know it is changing. A great evil rises from the deep. Soon all that we know will be lost.\"",
-      "origin": "feed"
-    },
-    {
-      "id": "new-inkling-interaction-model-e788c5",
-      "title": "New Inkling Interaction Model",
-      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-22T19:03:56.000Z",
-      "summary": "55 points and 8 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "steam-s-winter-sale-is-a-great-chance-to-grab-some-of-our-fa-4e1f85",
-      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-      "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-22T17:49:44.000Z",
-      "summary": "Like clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles both new and old, including some of our favorite games…",
-      "origin": "feed"
-    },
-    {
-      "id": "the-palmpilot-was-a-software-wonderland-no-app-store-require-3d6b75",
-      "title": "The PalmPilot was a software wonderland–no app store required",
-      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-22T17:40:08.000Z",
-      "summary": "138 points and 85 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "uber-and-weride-expand-self-driving-vehicle-partnership-to-l-9085be",
-      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-22T17:21:13.000Z",
-      "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-      "origin": "feed"
-    },
-    {
-      "id": "congress-just-made-it-a-lot-harder-for-trump-to-keep-his-tra-e910a6",
-      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-22T17:20:26.000Z",
-      "summary": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
-      "origin": "feed"
-    },
-    {
-      "id": "cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipa-810067",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-22T16:41:50.000Z",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "origin": "feed"
-    },
-    {
-      "id": "ftc-sues-roblox-for-allegedly-deceiving-parents-about-child--ca4d8b",
-      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-22T16:36:21.000Z",
-      "summary": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-      "origin": "feed"
-    },
-    {
-      "id": "tell-hn-upvote-interesting-stories-on-newest-cec3d1",
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "url": "https://news.ycombinator.com/item?id=51008888",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-22T16:16:01.000Z",
-      "summary": "788 points and 88 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "amazon-is-now-knocking-more-than-80-percent-off-select-strea-29bfbb",
-      "title": "Amazon is now knocking more than 80 percent off select streaming services",
-      "url": "https://www.theverge.com/gadgets/1059690/amazon-prime-video-digital-deals-week-2026-amc-crunchyroll-starz-deal-sale",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-22T16:00:00.000Z",
-      "summary": "Whether you’re in the mood for a cheesy Christmas movie marathon or need to keep the kids entertained over winter break, Amazon’s Digital Deals Week event has you covered. Now through January 2nd, Amazon is taking up to 82 percent off Prime Video add-on subscriptions, with many…",
-      "origin": "feed"
-    },
-    {
-      "id": "have-your-muse-talk-to-my-muse-and-we-ll-get-something-on-th-d06ce4",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-22T15:45:15.000Z",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "origin": "feed"
-    },
-    {
-      "id": "uh-oh-congress-is-no-longer-reaffirming-support-for-its-favo-a386ab",
-      "title": "Uh-oh—Congress is no longer reaffirming support for its favorite rocket",
-      "url": "https://arstechnica.com/space/2026/12/congress-is-no-longer-reaffirming-the-space-launch-system/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-22T15:22:25.000Z",
-      "summary": "Because I’m tall enough, I’m orange enough, but doggone it, Senators no longer like me.",
-      "origin": "feed"
-    },
-    {
-      "id": "ftc-sues-roblox-for-allegedly-misleading-parents-about-child-d6eafc",
-      "title": "FTC sues Roblox for allegedly misleading parents about child safety",
-      "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-22T15:19:40.000Z",
-      "summary": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters…",
-      "origin": "feed"
-    },
-    {
-      "id": "are-we-in-the-middle-of-the-next-crypto-war-bb5b55",
-      "title": "Are we in the middle of the next crypto war?",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-22T15:00:00.000Z",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "origin": "feed"
-    },
-    {
-      "id": "cheap-stuff-that-doesn-t-suck-take-4-139dd4",
-      "title": "Cheap stuff that doesn’t suck, take 4",
-      "url": "https://www.theverge.com/gadgets/1059105/cheap-gadgets-tech-under-50-controllers-chargers-bluetooth-trackers",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-22T14:44:11.000Z",
-      "summary": "We live in a world where there’s no shortage of inexpensive goods. Much of it is bad, but some of it isn’t. In fact, some of it is just fantastic. While we don’t deliberately seek out cheap stuff here at The Verge, it often finds us because of our various needs and hobbies.…",
-      "origin": "feed"
-    },
-    {
-      "id": "pervert-glasses-are-just-the-start-of-the-wearable-surveilla-d26039",
-      "title": "\"Pervert glasses\" are just the start of the wearable surveillance nightmare",
-      "url": "https://arstechnica.com/tech-policy/2026/12/pervert-glasses-are-just-the-start-of-the-wearable-surveillance-nightmare/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-22T14:12:21.000Z",
-      "summary": "Companies are trying to make smart glasses less creepy. But they're not the only devices recording everything around you.",
       "origin": "feed"
     }
   ]
