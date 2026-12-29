@@ -1,6 +1,336 @@
 {
-  "updatedAt": "2026-12-28T10:04:53.450Z",
+  "updatedAt": "2026-12-29T09:49:29.786Z",
   "items": [
+    {
+      "id": "rm-rf-usr-2011-4e1f63",
+      "title": "rm -rf /usr (2011)",
+      "url": "https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-29T05:28:12.000Z",
+      "summary": "85 points and 28 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "openrouter-for-uncensored-models-58f657",
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-29T01:30:04.000Z",
+      "summary": "289 points and 113 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "removing-a-fraud-prevention-test-from-claude-02098b",
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-29T01:18:53.000Z",
+      "summary": "609 points and 418 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "humane-3d2199",
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-29T01:13:50.000Z",
+      "summary": "220 points and 80 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "ai-s-gift-to-workers-in-2027-could-be-more-security-holes-to-a5afb4",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T22:30:28.000Z",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "origin": "feed"
+    },
+    {
+      "id": "the-recovery-of-the-morris-worm-s-original-source-code-after-322295",
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-28T22:13:22.000Z",
+      "summary": "220 points and 45 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "can-a-word-guessing-game-keep-ai-under-control-89a3a6",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T21:27:00.000Z",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "origin": "feed"
+    },
+    {
+      "id": "megaspeed-now-faces-criminal-charges-in-singapore-4aeca8",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T21:24:37.000Z",
+      "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "origin": "feed"
+    },
+    {
+      "id": "trump-s-attempts-to-prop-up-coal-aren-t-working-c1e338",
+      "title": "Trump's attempts to prop up coal aren't working",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T21:06:04.000Z",
+      "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+      "origin": "feed"
+    },
+    {
+      "id": "when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in--c7432e",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "origin": "feed"
+    },
+    {
+      "id": "the-mind-of-a-deepseek-engineer-e23337",
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-28T19:51:59.000Z",
+      "summary": "602 points and 291 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-2b84cd",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T19:41:10.000Z",
+      "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "origin": "feed"
+    },
+    {
+      "id": "what-will-enter-the-public-domain-in-2027-4c5082",
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-28T19:39:32.000Z",
+      "summary": "451 points and 142 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "scientists-turned-fish-cells-into-lasers-e8592d",
+      "title": "Scientists turned fish cells into lasers",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T19:35:02.000Z",
+      "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+      "origin": "feed"
+    },
+    {
+      "id": "how-hinge-is-courting-an-ai-wary-gen-z-0f71c0",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T19:08:14.000Z",
+      "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+      "origin": "feed"
+    },
+    {
+      "id": "the-apple-watch-series-12-is-back-to-its-best-price-ahead-of-ffca1c",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T17:16:06.000Z",
+      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off),…",
+      "origin": "feed"
+    },
+    {
+      "id": "why-zombie-ant-corpses-linger-longer-3050ec",
+      "title": "Why zombie-ant corpses linger longer",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T17:05:07.000Z",
+      "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+      "origin": "feed"
+    },
+    {
+      "id": "major-breach-of-ansible-s-official-registry-919cf1",
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-28T17:00:54.000Z",
+      "summary": "563 points and 151 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "claymation-with-three-js-3fc564",
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-28T16:52:49.000Z",
+      "summary": "836 points and 141 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "the-16-top-e-commerce-retail-marketing-advertising-entertain-00eef0",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "origin": "feed"
+    },
+    {
+      "id": "springer-nature-s-websites-have-been-offline-for-days-after--64c11c",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T15:46:39.000Z",
+      "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some…",
+      "origin": "feed"
+    },
+    {
+      "id": "trump-refuses-to-sign-tougher-ai-export-control-bill-but-wil-15b7a4",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T15:13:10.000Z",
+      "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do…",
+      "origin": "feed"
+    },
+    {
+      "id": "big-scientific-publisher-down-for-five-days-due-to-cybersecu-3dcde3",
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T15:13:05.000Z",
+      "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+      "origin": "feed"
+    },
+    {
+      "id": "the-20-top-cybersecurity-government-legal-and-regulatory-sta-3e3b55",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "origin": "feed"
+    },
+    {
+      "id": "energy-storage-had-a-big-2026-its-future-looks-even-brighter-2f3cdb",
+      "title": "Energy storage had a big 2026. Its future looks even brighter.",
+      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T14:04:00.000Z",
+      "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+      "origin": "feed"
+    },
+    {
+      "id": "pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-a-cc5cae",
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T14:00:34.000Z",
+      "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+      "origin": "feed"
+    },
+    {
+      "id": "with-the-echo-show-16-amazon-finally-put-a-computer-in-my-ki-f209a8",
+      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T14:00:00.000Z",
+      "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational…",
+      "origin": "feed"
+    },
+    {
+      "id": "2026-was-the-year-that-ai-changed-security-forever-535832",
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T13:00:38.000Z",
+      "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+      "origin": "feed"
+    },
+    {
+      "id": "i-m-ready-to-hand-my-inbox-over-to-ai-a99654",
+      "title": "I’m ready to hand my inbox over to AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T13:00:00.000Z",
+      "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is…",
+      "origin": "feed"
+    },
+    {
+      "id": "the-year-ai-broke-our-faith-in-the-written-world-ceb80a",
+      "title": "The year AI broke our faith in the written world",
+      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T12:30:00.000Z",
+      "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being…",
+      "origin": "feed"
+    },
+    {
+      "id": "tv-technica-our-picks-for-best-2026-shows-45395b",
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T12:00:05.000Z",
+      "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+      "origin": "feed"
+    },
+    {
+      "id": "the-pixel-tag-is-almost-the-best-android-tracker-around-b7a640",
+      "title": "The Pixel Tag is almost the best Android tracker around",
+      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware:…",
+      "origin": "feed"
+    },
+    {
+      "id": "the-ai-race-to-where-24aa25",
+      "title": "The AI race to where?",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-28T12:00:00.000Z",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to…",
+      "origin": "feed"
+    },
     {
       "id": "joining-thinking-machines-74db29",
       "title": "Joining Thinking Machines",
@@ -128,7 +458,7 @@
       "source": "TechCrunch",
       "category": "Tech news",
       "publishedAt": "2026-12-27T17:18:49.000Z",
-      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "summary": "Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom.",
       "origin": "feed"
     },
     {
@@ -190,6 +520,16 @@
       "publishedAt": "2026-12-27T12:00:00.000Z",
       "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the…",
       "origin": "feed"
+    },
+    {
+      "id": "netbsd-the-operating-system-that-refuses-to-retire-042759",
+      "title": "NetBSD: The operating system that refuses to retire",
+      "url": "https://yespress.io/netbsd",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-27T08:02:30.000Z",
+      "summary": "83 points and 38 comments on Hacker News.",
+      "origin": "hackernews"
     },
     {
       "id": "dav1d-1-6-0-concorde-60c25e",
@@ -660,346 +1000,6 @@
       "publishedAt": "2026-12-24T15:21:47.000Z",
       "summary": "20 points and 6 comments on Hacker News.",
       "origin": "hackernews"
-    },
-    {
-      "id": "a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans--f27885",
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T15:00:23.000Z",
-      "summary": "Watching Earth from spacecraft to understand what living planets look like.",
-      "origin": "feed"
-    },
-    {
-      "id": "popular-to-do-app-things-now-works-with-chatgpt-and-claude-ff1d0d",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T15:00:00.000Z",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "origin": "feed"
-    },
-    {
-      "id": "dutch-court-bans-sale-of-meta-pervert-glasses-citing-public--1c4540",
-      "title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T13:45:26.000Z",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.",
-      "origin": "feed"
-    },
-    {
-      "id": "meta-employees-knew-ai-answers-might-drive-traffic-away-from-ef080b",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T13:08:03.000Z",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the…",
-      "origin": "feed"
-    },
-    {
-      "id": "the-best-tech-of-2026-wasn-t-the-stuff-companies-wanted-me-t-141812",
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T13:00:41.000Z",
-      "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "origin": "feed"
-    },
-    {
-      "id": "here-are-25-thoughtful-digital-gifts-you-can-still-pick-up-b-cb7abe",
-      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T13:00:00.000Z",
-      "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds…",
-      "origin": "feed"
-    },
-    {
-      "id": "meta-ordered-to-stop-selling-smart-glasses-in-the-netherland-ee648c",
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T12:34:55.000Z",
-      "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the…",
-      "origin": "feed"
-    },
-    {
-      "id": "we-made-some-big-predictions-for-2026-in-spaceflight-how-did-8d51db",
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T12:00:10.000Z",
-      "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "origin": "feed"
-    },
-    {
-      "id": "the-night-sky-is-not-your-server-farm-ec3aab",
-      "title": "The night sky is not your server farm",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T12:00:00.000Z",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what…",
-      "origin": "feed"
-    },
-    {
-      "id": "the-fcc-is-retroactively-banning-dji-white-label-products-cf46db",
-      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T11:27:03.000Z",
-      "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply. Xtra…",
-      "origin": "feed"
-    },
-    {
-      "id": "openai-resumes-testing-model-that-wrote-poetry-and-held-a-we-59aa75",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T10:50:37.000Z",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even…",
-      "origin": "feed"
-    },
-    {
-      "id": "you-can-t-force-people-to-fix-things-an-interview-with-colin-d6a505",
-      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-24T09:07:27.000Z",
-      "summary": "32 points and 9 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "martin-fowler-s-take-on-coding-in-the-age-of-ai-agents-83de79",
-      "title": "Martin Fowler's Take on Coding in the Age of AI Agents",
-      "url": "https://martinfowler.com/fragments/2026-12-21.html",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-24T07:52:25.000Z",
-      "summary": "37 points and 17 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "neutrino-2-frontier-26b-reasoning-in-4-8-gb-d2821c",
-      "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
-      "url": "https://www.fermionresearch.com/research/neutrino-2/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-24T06:01:58.000Z",
-      "summary": "238 points and 79 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "revisiting-windows-nt-circa-april-1991-91d58e",
-      "title": "Revisiting Windows NT circa April 1991",
-      "url": "https://www.pcjs.org/blog/2026/12/21/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-24T05:09:37.000Z",
-      "summary": "52 points and 4 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "opus-5-6-passes-opus-5-5-as-most-condescending-model-8190fc",
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-23T23:53:32.000Z",
-      "summary": "446 points and 229 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "neon-vs-opus-we-measured-what-benchmarks-can-t-tell-you-6c91f7",
-      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "url": "https://devin.ai/blog/neon-vs-opus",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-23T23:51:07.000Z",
-      "summary": "319 points and 114 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "in-memoriam-our-top-12-clint-eastwood-films-639b48",
-      "title": "In Memoriam: Our top 12 Clint Eastwood films",
-      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T23:10:59.000Z",
-      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-      "origin": "feed"
-    },
-    {
-      "id": "in-memoriam-clint-eastwood-639b48",
-      "title": "In Memoriam: Clint Eastwood",
-      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T23:10:59.000Z",
-      "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-      "origin": "feed"
-    },
-    {
-      "id": "sam-altman-proposes-a-new-federal-agency-says-ai-safety-requ-afb5de",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T22:19:38.000Z",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "origin": "feed"
-    },
-    {
-      "id": "spacex-says-it-deliberately-slowed-starlink-in-ukraine-to-pr-c777b2",
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T21:40:44.000Z",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections…",
-      "origin": "feed"
-    },
-    {
-      "id": "tesla-delivers-first-steering-wheel-less-cybercab-to-private-01bbcf",
-      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T21:09:22.000Z",
-      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the…",
-      "origin": "feed"
-    },
-    {
-      "id": "facing-congressional-inquiries-spacex-details-its-restrictio-70d1a5",
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T21:00:50.000Z",
-      "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "origin": "feed"
-    },
-    {
-      "id": "tesla-delivers-its-first-cybercab-to-a-private-customer-7d2d7b",
-      "title": "Tesla delivers its first Cybercab to a private customer",
-      "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T19:27:01.000Z",
-      "summary": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
-      "origin": "feed"
-    },
-    {
-      "id": "open-source-ai-backers-are-organizing-for-a-washington-fight-026de1",
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-23T19:17:45.000Z",
-      "summary": "1512 points and 526 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "one-of-the-most-intricate-planetary-missions-ever-stung-by-i-c1acc2",
-      "title": "One of the most intricate planetary missions ever stung by its own complexity",
-      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T19:00:10.000Z",
-      "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-      "origin": "feed"
-    },
-    {
-      "id": "inside-anthropic-ai-agents-run-the-show-and-humans-try-to-ca-cd2da7",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T18:51:10.000Z",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
-      "origin": "feed"
-    },
-    {
-      "id": "the-kobo-libra-colour-is-a-great-kindle-alternative-that-s-3-1f55af",
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T18:47:35.000Z",
-      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers you can buy. Right now, the excellent ebook reader is available from Amazon, Best Buy, and…",
-      "origin": "feed"
-    },
-    {
-      "id": "avoid-americanisms-drowning-in-ai-complaints-uk-judge-sugges-a22e85",
-      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T18:30:32.000Z",
-      "summary": "Without good prompts, AI writes too many words too quickly.",
-      "origin": "feed"
-    },
-    {
-      "id": "palo-alto-networks-to-acquire-terra-security-to-tackle-ai-se-f5c85f",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T18:12:10.000Z",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "origin": "feed"
-    },
-    {
-      "id": "hundreds-of-papers-include-randomly-generated-data-c24083",
-      "title": "Hundreds of papers include randomly generated data",
-      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T17:50:51.000Z",
-      "summary": "Only a subset of cases present the random data as genuine, though.",
-      "origin": "feed"
-    },
-    {
-      "id": "show-hn-tracking-hn-sentiment-on-ai-labs-and-their-models-2dddb6",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-23T17:46:50.000Z",
-      "summary": "432 points and 195 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-lar-1ba380",
-      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T17:22:03.000Z",
-      "summary": "Feared China crackdown on rare earths could slow chip production globally.",
-      "origin": "feed"
-    },
-    {
-      "id": "roku-s-home-screen-is-recommending-fox-apps-following-acquis-39c836",
-      "title": "Roku's home screen is recommending Fox apps following acquisition",
-      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-23T17:20:38.000Z",
-      "summary": "Users can opt out of recommendations.",
-      "origin": "feed"
     }
   ]
 }
