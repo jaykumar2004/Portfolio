@@ -1,6 +1,326 @@
 {
-  "updatedAt": "2026-12-29T09:49:29.786Z",
+  "updatedAt": "2026-12-30T09:40:25.978Z",
   "items": [
+    {
+      "id": "a-fast-formally-verified-and-trustworthy-wasm-compiler-7d4fd3",
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-30T07:55:12.000Z",
+      "summary": "34 points and 6 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "surging-electricity-investment-is-transforming-life-in-the-g-324e74",
+      "title": "Surging electricity investment is transforming life in the global south",
+      "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-30T07:44:12.000Z",
+      "summary": "50 points and 40 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "beating-neural-nets-with-code-4b5e18",
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-30T06:35:19.000Z",
+      "summary": "95 points and 28 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "claude-opus-5-6-silently-sabotaged-project-over-its-own-ethi-5d15ba",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-30T04:39:27.000Z",
+      "summary": "440 points and 190 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "meta-has-been-selling-a-sunny-story-about-ai-but-in-private--fe0079",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "origin": "feed"
+    },
+    {
+      "id": "happy-17th-birthday-to-krebsonsecurity-com-46ddb5",
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-29T23:33:38.000Z",
+      "summary": "269 points and 24 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "trump-s-strikes-on-cuba-put-key-energy-shipping-routes-at-ri-5138f3",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T23:24:45.000Z",
+      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it…",
+      "origin": "feed"
+    },
+    {
+      "id": "we-dug-we-pestered-we-published-our-favorite-scoops-of-2026-64ebc7",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T23:23:56.000Z",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "origin": "feed"
+    },
+    {
+      "id": "meta-s-ai-chief-called-humans-stupid-and-predicted-a-post-ai-f8c877",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T22:44:41.000Z",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper,…",
+      "origin": "feed"
+    },
+    {
+      "id": "ask-hn-best-short-but-information-dense-books-81e160",
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-29T20:50:58.000Z",
+      "summary": "562 points and 379 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "politics-overrules-personal-experience-partisanship-and-anti-1fd12c",
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T20:41:40.000Z",
+      "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+      "origin": "feed"
+    },
+    {
+      "id": "xpeng-ceo-says-humanoid-robots-could-become-more-profitable--922855",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "origin": "feed"
+    },
+    {
+      "id": "a-26-year-old-glibc-bug-that-gives-you-root-without-a-passwo-8aff43",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-29T20:01:30.000Z",
+      "summary": "1116 points and 471 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "spacex-made-future-ventures-investors-a-lot-of-money-now-the-9f757d",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T19:44:30.000Z",
+      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal…",
+      "origin": "feed"
+    },
+    {
+      "id": "eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrog-23cc17",
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T18:10:01.000Z",
+      "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+      "origin": "feed"
+    },
+    {
+      "id": "japan-engineer-behind-qr-code-drew-inspiration-from-go-board-afa079",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-29T17:06:32.000Z",
+      "summary": "304 points and 44 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "europe-s-electricity-live-9d770b",
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-29T16:56:17.000Z",
+      "summary": "727 points and 319 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "the-beats-powerbeats-pro-2-are-80-off-marking-a-new-low-pric-82d1f3",
+      "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+      "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T16:30:00.000Z",
+      "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy. Other colors…",
+      "origin": "feed"
+    },
+    {
+      "id": "why-nuclear-startups-are-supersizing-their-small-modular-rea-749983",
+      "title": "Why nuclear startups are supersizing their small modular reactors",
+      "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T16:17:00.000Z",
+      "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+      "origin": "feed"
+    },
+    {
+      "id": "nvidia-s-biggest-startup-bets-since-2023-from-ai-labs-to-rob-7bb400",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "origin": "feed"
+    },
+    {
+      "id": "wooting-s-100he-is-its-next-full-size-keyboard-coming-in-202-9b6ce9",
+      "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+      "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T16:04:50.000Z",
+      "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design,…",
+      "origin": "feed"
+    },
+    {
+      "id": "the-18-top-logistics-and-industrial-startups-from-disrupt-st-7a0259",
+      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "origin": "feed"
+    },
+    {
+      "id": "ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027-bb7cf6",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "origin": "feed"
+    },
+    {
+      "id": "the-31-top-enterprise-human-resources-and-recruiting-startup-fde804",
+      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+      "origin": "feed"
+    },
+    {
+      "id": "the-aeon-pro-is-an-elite-controller-for-the-gamer-who-has-ev-d51189",
+      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time. The buttons,…",
+      "origin": "feed"
+    },
+    {
+      "id": "a-new-app-tries-to-redefine-your-relationship-with-phone-cal-28ab2c",
+      "title": "A new app tries to redefine your relationship with phone calls",
+      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T14:00:00.000Z",
+      "summary": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about.…",
+      "origin": "feed"
+    },
+    {
+      "id": "playstation-has-been-training-ai-on-your-personal-data-for-m-91e4d6",
+      "title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T13:57:14.000Z",
+      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom…",
+      "origin": "feed"
+    },
+    {
+      "id": "a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal--5d6ba2",
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T13:00:18.000Z",
+      "summary": "There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.",
+      "origin": "feed"
+    },
+    {
+      "id": "claude-s-office-suite-is-a-logical-step-toward-workplace-slo-6577ca",
+      "title": "Claude’s office suite is a logical step toward workplace slopification",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's…",
+      "origin": "feed"
+    },
+    {
+      "id": "a-guide-to-congress-big-plans-for-big-tech-0c742d",
+      "title": "A guide to Congress’ big plans for Big Tech",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T13:00:00.000Z",
+      "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears…",
+      "origin": "feed"
+    },
+    {
+      "id": "film-technica-our-top-picks-for-the-best-films-of-2026-5a9f6d",
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T12:00:15.000Z",
+      "summary": "Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.",
+      "origin": "feed"
+    },
+    {
+      "id": "the-movies-we-couldn-t-stop-talking-about-in-2026-be5385",
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-29T12:00:00.000Z",
+      "summary": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show…",
+      "origin": "feed"
+    },
     {
       "id": "rm-rf-usr-2011-4e1f63",
       "title": "rm -rf /usr (2011)",
@@ -189,6 +509,16 @@
       "category": "Community",
       "publishedAt": "2026-12-28T16:52:49.000Z",
       "summary": "836 points and 141 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "ask-hn-is-requiring-full-disk-access-for-a-coding-test-norma-512811",
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-28T16:44:20.000Z",
+      "summary": "186 points and 130 comments on Hacker News.",
       "origin": "hackernews"
     },
     {
@@ -670,336 +1000,6 @@
       "publishedAt": "2026-12-26T13:00:00.000Z",
       "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to…",
       "origin": "feed"
-    },
-    {
-      "id": "europe-finally-builds-world-class-evs-but-will-americans-pay-588894",
-      "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-      "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-26T12:00:00.000Z",
-      "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\"…",
-      "origin": "feed"
-    },
-    {
-      "id": "happy-eyeballs-v3-in-firefox-d80d60",
-      "title": "Happy Eyeballs v3 in Firefox",
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-26T06:49:32.000Z",
-      "summary": "13 points and 4 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "bookworm-is-a-3d-pdf-reader-9b2eda",
-      "title": "Bookworm is a 3D PDF reader",
-      "url": "https://github.com/resarytrew/bookworm",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-26T06:32:15.000Z",
-      "summary": "7 points and 0 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "abandonment-of-safe-medical-advice-by-llms-under-patient-res-4c2400",
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-26T06:21:09.000Z",
-      "summary": "13 points and 0 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "in-browser-stm32-bare-metal-arduino-like-ide-c13e2c",
-      "title": "In-browser STM32 bare metal Arduino-like IDE",
-      "url": "https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-26T01:53:14.000Z",
-      "summary": "48 points and 3 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "thin-nbp-wires-outperform-copper-in-computer-chips-80a3f6",
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-26T00:39:14.000Z",
-      "summary": "75 points and 44 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "a-look-back-at-the-european-unicorns-of-2026-975a45",
-      "title": "A look back at the European unicorns of 2026",
-      "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-25T23:45:00.000Z",
-      "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-      "origin": "feed"
-    },
-    {
-      "id": "2026-was-the-year-ai-pace-quitting-became-a-thing-a81208",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-25T23:25:29.000Z",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "origin": "feed"
-    },
-    {
-      "id": "end-of-an-era-dee40b",
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-25T21:29:57.000Z",
-      "summary": "362 points and 298 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "ask-hn-what-fiction-books-have-you-been-reading-in-2026-b10eee",
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-25T19:53:20.000Z",
-      "summary": "379 points and 601 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "astronauts-conduct-christmas-eve-spacewalk-to-repair-iss-9eeccb",
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-25T18:32:19.000Z",
-      "summary": "176 points and 20 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "freenet-1-0-eb119a",
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-25T18:01:56.000Z",
-      "summary": "1049 points and 347 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "inference-cooperative-b6e88a",
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-25T15:49:54.000Z",
-      "summary": "364 points and 121 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "i-tried-adam-mosseri-s-300-negroni-and-unfortunately-it-s-ve-eed303",
-      "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-      "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-25T13:00:00.000Z",
-      "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe. For the uninitiated, a…",
-      "origin": "feed"
-    },
-    {
-      "id": "jensen-huang-and-the-dark-side-of-the-founder-myth-c1091c",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at…",
-      "origin": "feed"
-    },
-    {
-      "id": "volkswagen-is-the-canary-in-china-s-automotive-coal-mine-24bf34",
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-25T12:00:00.000Z",
-      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a…",
-      "origin": "feed"
-    },
-    {
-      "id": "my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-ga-f0b936",
-      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
-      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-25T11:00:28.000Z",
-      "summary": "This holiday season, give the gift of repairability.",
-      "origin": "feed"
-    },
-    {
-      "id": "evenlab-a-new-color-space-33c96e",
-      "title": "Evenlab, a new color space",
-      "url": "https://meetevenlab.vercel.app/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-25T05:54:30.000Z",
-      "summary": "41 points and 7 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "opus-had-silently-removed-full-protein-sequences-from-our-mu-30ad5b",
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-25T05:34:38.000Z",
-      "summary": "494 points and 151 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "what-s-new-in-ruby-4-1-e2cc6e",
-      "title": "What's New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-25T02:58:54.000Z",
-      "summary": "151 points and 52 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "zerotier-data-security-incident-44ab77",
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-25T02:49:27.000Z",
-      "summary": "103 points and 46 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "in-defense-of-openai-s-anti-capitalist-poet-ai-agents-c556a4",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T22:32:42.000Z",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "origin": "feed"
-    },
-    {
-      "id": "a-full-0-click-airdrop-chain-from-a-tls-bug-a2c3e5",
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-24T21:42:31.000Z",
-      "summary": "297 points and 82 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "backdoor-in-upstream-anacron-since-dec-2025-ed71a8",
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-24T19:48:05.000Z",
-      "summary": "524 points and 162 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "celebrate-nature-s-wild-and-wacky-creatures-with-animal-oddb-7ddd19",
-      "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
-      "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
-      "source": "Ars Technica",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T18:44:38.000Z",
-      "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
-      "origin": "feed"
-    },
-    {
-      "id": "rabbit-r1-gets-a-rebirth-with-os3-software-overhaul-dd87d4",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T18:00:00.000Z",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows,…",
-      "origin": "feed"
-    },
-    {
-      "id": "maven-pet-tracks-your-dog-s-vitals-so-you-can-chew-them-over-82d1d3",
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T16:38:02.000Z",
-      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "origin": "feed"
-    },
-    {
-      "id": "why-tech-made-us-feel-insane-this-year-221d5f",
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T16:01:28.000Z",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "origin": "feed"
-    },
-    {
-      "id": "tell-hn-merry-christmas-9385db",
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-24T15:58:26.000Z",
-      "summary": "1298 points and 395 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "an-arm-hackintosh-with-a-metal-driver-for-amd-rdna3-gpus-c82067",
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-24T15:42:51.000Z",
-      "summary": "495 points and 226 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit-425919",
-      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T15:40:17.000Z",
-      "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
-      "origin": "feed"
-    },
-    {
-      "id": "aqara-s-feature-rich-smart-thermostat-is-25-percent-off-for--b543c1",
-      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-24T15:30:00.000Z",
-      "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s…",
-      "origin": "feed"
-    },
-    {
-      "id": "my-most-ambitious-christmas-present-runs-on-a-13-year-old-ki-3c5a21",
-      "title": "My Most Ambitious Christmas Present Runs on a 13-Year-Old Kindle",
-      "url": "https://fabian-kuebler.com/posts/ambitious-christmas-present/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-24T15:21:47.000Z",
-      "summary": "20 points and 6 comments on Hacker News.",
-      "origin": "hackernews"
     }
   ]
 }
