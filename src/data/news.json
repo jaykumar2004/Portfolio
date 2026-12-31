@@ -1,6 +1,286 @@
 {
-  "updatedAt": "2026-12-30T09:40:25.978Z",
+  "updatedAt": "2026-12-31T09:41:50.023Z",
   "items": [
+    {
+      "id": "claude-sift-beacon-evidence-30ad3e",
+      "title": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-31T08:50:46.000Z",
+      "summary": "14 points and 2 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "california-outlaws-free-ai-tools-that-won-t-tag-your-picture-5217b1",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-31T08:00:01.000Z",
+      "summary": "61 points and 19 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "whatsapp-s-metadata-collection-undermines-end-to-end-encrypt-a6f96c",
+      "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-31T06:05:35.000Z",
+      "summary": "182 points and 54 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "computer-please-9fcadf",
+      "title": "Computer, Please",
+      "url": "https://computerplease.dev/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-31T01:19:32.000Z",
+      "summary": "203 points and 61 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "the-epa-won-t-pull-the-plug-on-its-online-archive-just-yet-96841d",
+      "title": "The EPA won’t pull the plug on its online archive just yet",
+      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T22:59:07.000Z",
+      "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups…",
+      "origin": "feed"
+    },
+    {
+      "id": "cryptographic-algorithm-transitions-b3d738",
+      "title": "Cryptographic Algorithm Transitions",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-30T22:47:32.000Z",
+      "summary": "584 points and 357 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-94bb67",
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T21:07:58.000Z",
+      "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "origin": "feed"
+    },
+    {
+      "id": "the-trump-administration-doesn-t-have-a-science-policy-it-ha-cb5f06",
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T20:12:33.000Z",
+      "summary": "The administration's approach to science is even more confused than it needs to be.",
+      "origin": "feed"
+    },
+    {
+      "id": "card-skimmer-hiding-inside-an-icon-as-an-invisible-1px-image-dfba3e",
+      "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-30T18:58:40.000Z",
+      "summary": "130 points and 45 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "is-kalshi-stacked-against-the-little-guy-e4d62f",
+      "title": "Is Kalshi stacked against the little guy?",
+      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T18:49:46.000Z",
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "origin": "feed"
+    },
+    {
+      "id": "trump-signs-ban-on-prediction-market-gambling-involving-war--bc25b8",
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T18:25:25.000Z",
+      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on…",
+      "origin": "feed"
+    },
+    {
+      "id": "down-the-usb-c-rabbit-hole-fbb3ba",
+      "title": "Down the USB-C rabbit hole",
+      "url": "https://chuck.is/usb-c/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-30T17:21:28.000Z",
+      "summary": "431 points and 246 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "the-worst-hacks-breaches-and-cyberattacks-of-2026-b5201e",
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T17:05:00.000Z",
+      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "origin": "feed"
+    },
+    {
+      "id": "ladybird-is-now-available-for-windows-b0b724",
+      "title": "Ladybird is now available for Windows",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-30T16:50:14.000Z",
+      "summary": "1142 points and 528 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "geothermal-promises-to-start-reshaping-the-grid-in-2027-7da3bf",
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T16:45:00.000Z",
+      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "origin": "feed"
+    },
+    {
+      "id": "shrooms-md-recreational-drugs-for-your-agent-6396ae",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-30T16:34:35.000Z",
+      "summary": "566 points and 166 comments on Hacker News.",
+      "origin": "hackernews"
+    },
+    {
+      "id": "treating-yourself-after-the-holidays-how-oura-ring-5-and-rin-b9e720",
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T15:43:18.000Z",
+      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "origin": "feed"
+    },
+    {
+      "id": "how-to-get-the-ai-pop-ups-in-your-google-docs-to-go-away-d790ec",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "origin": "feed"
+    },
+    {
+      "id": "snapchat-will-add-a-90-minute-time-limit-for-teens-as-part-o-41f4a6",
+      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T15:23:46.000Z",
+      "summary": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay…",
+      "origin": "feed"
+    },
+    {
+      "id": "the-21-top-fintech-proptech-smart-cities-startups-from-disru-4a2a24",
+      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
+      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T15:00:00.000Z",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "origin": "feed"
+    },
+    {
+      "id": "google-s-gemini-ai-code-breach-is-being-investigated-by-the--cbb9f8",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T14:28:47.000Z",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the…",
+      "origin": "feed"
+    },
+    {
+      "id": "switchbot-s-new-ai-art-frame-made-me-rethink-color-e-ink-cefe7b",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I…",
+      "origin": "feed"
+    },
+    {
+      "id": "customers-paid-the-price-for-smart-gadget-companies-growing--5b9192",
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T13:00:27.000Z",
+      "summary": "Op-ed: A fridge should keep food cold, even without the latest software.",
+      "origin": "feed"
+    },
+    {
+      "id": "nvidia-funded-an-explosion-of-ai-companies-now-it-might-leav-14b2d5",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T13:00:00.000Z",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave,…",
+      "origin": "feed"
+    },
+    {
+      "id": "prediction-markets-in-2026-we-don-t-offer-gambling-judges-ye-35bd41",
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "source": "Ars Technica",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T12:00:04.000Z",
+      "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+      "origin": "feed"
+    },
+    {
+      "id": "the-year-ai-hacked-it-all-8914a7",
+      "title": "The year AI hacked it all",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T12:00:00.000Z",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI cybersecurity hiccups came fast and furious,…",
+      "origin": "feed"
+    },
+    {
+      "id": "google-pulls-yet-another-pixel-ai-feature-that-it-hyped-at-l-b03833",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "category": "Tech news",
+      "publishedAt": "2026-12-30T11:00:48.000Z",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11…",
+      "origin": "feed"
+    },
+    {
+      "id": "why-i-love-julia-734090",
+      "title": "Why I love Julia",
+      "url": "https://blog.ofdisorder.de/blogs/006.html",
+      "source": "Hacker News",
+      "category": "Community",
+      "publishedAt": "2026-12-30T09:22:20.000Z",
+      "summary": "169 points and 75 comments on Hacker News.",
+      "origin": "hackernews"
+    },
     {
       "id": "a-fast-formally-verified-and-trustworthy-wasm-compiler-7d4fd3",
       "title": "A fast, formally verified, and trustworthy Wasm compiler",
@@ -720,286 +1000,6 @@
       "publishedAt": "2026-12-28T02:32:15.000Z",
       "summary": "1434 points and 407 comments on Hacker News.",
       "origin": "hackernews"
-    },
-    {
-      "id": "m4-max-on-linux-up-to-2-8-the-battery-life-612274",
-      "title": "M4 Max on Linux: up to 2.8× the battery life",
-      "url": "https://axxzywastaken.github.io/aurora-feed/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-28T00:56:44.000Z",
-      "summary": "507 points and 262 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "ansible-galaxy-down-over-24-hours-no-eta-for-recovery-ca62b2",
-      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
-      "url": "https://status.ansible.community",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-28T00:46:43.000Z",
-      "summary": "154 points and 62 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "trump-warns-republicans-that-chip-export-bill-would-make-att-9c96e1",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-27T22:15:00.000Z",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "origin": "feed"
-    },
-    {
-      "id": "tired-of-doomscrolling-try-these-apps-instead-a7b8f4",
-      "title": "Tired of doomscrolling? Try these apps instead",
-      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-27T22:00:00.000Z",
-      "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-      "origin": "feed"
-    },
-    {
-      "id": "elizabeth-holmes-has-a-new-legal-team-1bb9f4",
-      "title": "Elizabeth Holmes has a new legal team",
-      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-27T20:46:37.000Z",
-      "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-      "origin": "feed"
-    },
-    {
-      "id": "google-says-it-s-adding-guardrails-to-prevent-gemini-from-we-8e1709",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-27T19:32:22.000Z",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "origin": "feed"
-    },
-    {
-      "id": "vodafone-says-cyberattack-affected-limited-information-about-740459",
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-27T17:18:49.000Z",
-      "summary": "Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom.",
-      "origin": "feed"
-    },
-    {
-      "id": "asia-pacific-ends-2026-on-high-cyber-alert-27efa4",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-27T17:00:00.000Z",
-      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "origin": "feed"
-    },
-    {
-      "id": "the-21-top-consumer-edtech-and-social-impact-startups-from-d-4a7cab",
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-27T16:00:00.000Z",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "origin": "feed"
-    },
-    {
-      "id": "pulling-up-the-ladder-locking-down-the-future-df8609",
-      "title": "Pulling up the ladder, locking down the future",
-      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-27T15:02:38.000Z",
-      "summary": "1469 points and 622 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "the-38-top-biotech-pharma-health-and-wellness-startups-from--acc866",
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-27T15:00:00.000Z",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "origin": "feed"
-    },
-    {
-      "id": "the-latest-yoto-mini-is-my-kid-s-favorite-and-only-gadget-7c3859",
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-27T14:00:00.000Z",
-      "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
-      "origin": "feed"
-    },
-    {
-      "id": "how-china-s-evs-became-an-existential-threat-to-the-us-13d972",
-      "title": "How China’s EVs became an existential threat to the US",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-27T12:00:00.000Z",
-      "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the…",
-      "origin": "feed"
-    },
-    {
-      "id": "netbsd-the-operating-system-that-refuses-to-retire-042759",
-      "title": "NetBSD: The operating system that refuses to retire",
-      "url": "https://yespress.io/netbsd",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-27T08:02:30.000Z",
-      "summary": "83 points and 38 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "dav1d-1-6-0-concorde-60c25e",
-      "title": "Dav1d 1.6.0 Concorde",
-      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-27T06:48:48.000Z",
-      "summary": "74 points and 8 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "stryker-what-is-mutation-testing-e21cde",
-      "title": "Stryker – What is mutation testing?",
-      "url": "https://stryker-mutator.io/docs/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-27T06:47:44.000Z",
-      "summary": "36 points and 12 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "intel-gpu-d270-software-ready-for-evolving-ai-models-acd902",
-      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-27T04:46:00.000Z",
-      "summary": "35 points and 12 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "worldflow-large-scale-text-to-video-generation-in-representa-48fbd8",
-      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-27T04:36:46.000Z",
-      "summary": "55 points and 4 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "dither-is-a-programming-language-for-creative-coding-b703fd",
-      "title": "Dither is a programming language for creative coding",
-      "url": "https://dither-lang.netlify.app/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-27T03:57:34.000Z",
-      "summary": "75 points and 11 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "meta-review-identifies-what-works-and-what-doesn-t-to-reduce-6e4993",
-      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-27T03:47:52.000Z",
-      "summary": "86 points and 91 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-s-1088c2",
-      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-26T21:30:32.000Z",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "origin": "feed"
-    },
-    {
-      "id": "it-s-a-tough-time-for-influencers-dd7a0d",
-      "title": "It’s a tough time for influencers",
-      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-26T20:56:38.000Z",
-      "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-      "origin": "feed"
-    },
-    {
-      "id": "filling-arbitrary-shapes-with-non-overlapping-procedural-flo-dc29c7",
-      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-26T20:01:22.000Z",
-      "summary": "267 points and 13 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "study-finds-ai-chatbots-abandon-safe-medical-advice-when-use-a2c63a",
-      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-26T18:25:12.000Z",
-      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "origin": "feed"
-    },
-    {
-      "id": "frontier-ai-arrives-in-laptop-sized-open-models-approximatel-a9af9a",
-      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "source": "Hacker News",
-      "category": "Community",
-      "publishedAt": "2026-12-26T16:19:19.000Z",
-      "summary": "1011 points and 399 comments on Hacker News.",
-      "origin": "hackernews"
-    },
-    {
-      "id": "the-17-top-automotive-transportation-space-and-defense-tech--66f30a",
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-26T16:00:00.000Z",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "origin": "feed"
-    },
-    {
-      "id": "the-18-top-ag-food-energy-and-clean-tech-startups-from-disru-36ebc8",
-      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
-      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "category": "Tech news",
-      "publishedAt": "2026-12-26T15:00:00.000Z",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
-      "origin": "feed"
-    },
-    {
-      "id": "one-company-says-congress-just-gave-it-a-green-light-for-dee-b53fef",
-      "title": "One company says Congress just gave it a green light for deep-sea mining",
-      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
-      "source": "The Verge",
-      "category": "Tech news",
-      "publishedAt": "2026-12-26T13:00:00.000Z",
-      "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to…",
-      "origin": "feed"
     }
   ]
 }
